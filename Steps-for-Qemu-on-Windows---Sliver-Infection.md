@@ -13,7 +13,7 @@
   
   
 ### Step 3: Run Tiny Core Linux in Qemu
-Launch command prompt:
+Launch command prompt:  
 `cd to folder holding Qemu files`  
 `qemu-system-x86_64.exe -boot d -cdrom <file path of Tiny Core Linux ISO> -m 1024`  
 
