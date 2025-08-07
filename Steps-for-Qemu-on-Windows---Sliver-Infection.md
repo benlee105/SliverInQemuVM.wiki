@@ -1,7 +1,7 @@
 ### Step 1: Get Qemu for Windows
-- In https://www.qemu.org/download/#windows, there is a link to https://qemu.weilnetz.de/w64/
-  
-- Get the latest version of Qemu Installer for Windows from qemu.weilnetz website, then unzip the EXE file
+- In https://www.qemu.org/download/#windows, there is a link to https://qemu.weilnetz.de/w64/  
+- Get the latest version of Qemu Installer for Windows from qemu.weilnetz website, then **unzip the EXE file**
+- You DO NOT need to install Qemu, you just need to unzip.
   
 <img width="209" height="148" alt="image" src="https://github.com/user-attachments/assets/a10788f8-f2ce-423c-bb4f-b1be279814f3" />
   
