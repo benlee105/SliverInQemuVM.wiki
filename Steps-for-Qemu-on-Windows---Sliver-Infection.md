@@ -44,7 +44,7 @@ On Tiny Core Linux in Qemu:
   
 <img width="421" height="67" alt="image" src="https://github.com/user-attachments/assets/d2069ce0-e620-4352-949e-da01b6e1fc6e" />
 
-### Step 7: Use the C2
+### Step 7: Use Sliver C2
 On Kali VM:  
 type `use` then press Enter twice
 
