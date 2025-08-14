@@ -74,6 +74,7 @@ Copy out infected_tinycore.iso to Windows, then run with qemu
 `sudo cp ~/Desktop/openssl.tcz .`  
 `sudo cp ~/Desktop/ca-certificates.tcz .`  
 `sudo cp ~/Desktop/curl.tcz .`  
+`sudo chmod 777 *`  
 
 3. Then continue repackaging and running.
 
