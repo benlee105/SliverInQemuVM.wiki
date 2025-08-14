@@ -60,7 +60,7 @@ Copy out infected_tinycore.iso to Windows, then run with qemu
 `qemu-system-x86_64.exe -boot d -cdrom infected_tinycore.iso -m 1024`
 
 ## Notes on installing curl + openssl on TinyVM
-1. Download below and place on Kali Desktop:
+1. Download below and place on Kali Desktop:  
 `http://tinycorelinux.net/16.x/x86/tcz/gcc_libs.tcz`  
 `http://tinycorelinux.net/16.x/x86/tcz/libzstd.tcz`  
 `http://tinycorelinux.net/16.x/x86/tcz/openssl.tcz`  
