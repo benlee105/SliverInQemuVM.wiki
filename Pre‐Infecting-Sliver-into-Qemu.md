@@ -46,7 +46,9 @@ This unpacks the VM OS files into ~/Desktop/corefs
  `cd ~/Desktop`  
  `mkdir tempo`  
 
-3. Unzip Core-current.iso in Windows, copy both boot and [BOOT] folders into Kali ~/Desktop/tempo, then run the commands to replace the clean core.gz, with infected core.gz, then package into ISO:  
+3. Open Core-current.iso with Engrampa Archive Manager > copy both boot and [BOOT] folders into Kali ~/Desktop/tempo
+
+4. Run the commands to replace the clean core.gz, with infected core.gz, then package into ISO:  
  `cd ~/Desktop/tempo/boot`  
  `rm -f core.gz`  
  `cp ~/Desktop/core.gz ~/Desktop/tempo/boot`  
