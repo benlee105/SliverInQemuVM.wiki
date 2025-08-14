@@ -11,13 +11,14 @@ If you face issues with apt install with Kali, refer to the links below:
 2. https://benleeyr.wordpress.com/2023/12/12/kali-unable-to-locate-package/
 
 ## Step 2 - Unpack
-1. In Windows, unzip Core-current.iso > navigate into boot folder
-2. Copy core.gz into Kali Desktop
+1. In Kali, open Core-current.iso with Engrampa Archive Manager > navigate into boot folder
+2. Copy core.gz into Desktop
 3. Launch Terminal in Kali and run the commands below  
  `cd Desktop`  
  `mkdir corefs`  
  `cd corefs`  
  `gzip -dc ../core.gz | sudo cpio -idm --no-absolute-filenames`
+ `rm -f core.gz`
 
 This unpacks the VM OS files into ~/Desktop/corefs
 
