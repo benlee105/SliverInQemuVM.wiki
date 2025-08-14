@@ -17,8 +17,7 @@ If you face issues with apt install with Kali, refer to the links below:
  `cd Desktop`  
  `mkdir corefs`  
  `cd corefs`  
- `gzip -dc ../core.gz | sudo cpio -idm --no-absolute-filenames`
- `rm -f core.gz`
+ `gzip -dc ../core.gz | sudo cpio -idm --no-absolute-filenames && rm -f core.gz`
 
 This unpacks the VM OS files into ~/Desktop/corefs
 
