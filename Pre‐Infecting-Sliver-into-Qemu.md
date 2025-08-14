@@ -58,3 +58,21 @@ This unpacks the VM OS files into ~/Desktop/corefs
 ## Step 5 - Run
 Copy out infected_tinycore.iso to Windows, then run with qemu  
 `qemu-system-x86_64.exe -boot d -cdrom infected_tinycore.iso -m 1024`
+
+## Notes on installing curl + openssl on TinyVM
+1. Download below:
+`http://tinycorelinux.net/16.x/x86/tcz/gcc_libs.tcz`  
+`http://tinycorelinux.net/16.x/x86/tcz/libzstd.tcz`  
+`http://tinycorelinux.net/16.x/x86/tcz/openssl.tcz`  
+`http://tinycorelinux.net/16.x/x86/tcz/ca-certificates.tcz`  
+`http://tinycorelinux.net/16.x/x86/tcz/curl.tcz`  
+
+2. Follow steps above to pack in and recompile. Place the .tcz files in the VM's /home.
+
+3. Install using the commands and sequence below. Do not sudo, do not install as root:
+`cd /home`  
+`tce-load -i gcc_libs.tcz`  
+`tce-load -i lizstd.tcz`  
+`tce-load -i openssl.tcz`  
+`tce-load -i ca-certificates.tcz`  
+`tce-load -i curl.tcz`  
