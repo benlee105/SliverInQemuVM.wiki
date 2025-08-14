@@ -79,7 +79,7 @@ Copy out infected_tinycore.iso to Windows, then run with qemu
 
 3. Then continue repackaging and running.
 
-4. Install using the commands and sequence below. Do not sudo, do not install as root:
+4. Install using the commands and sequence below. Do not sudo, do not install as root:  
 `cd /home`  
 `tce-load -i gcc_libs.tcz`  
 `tce-load -i lizstd.tcz`  
